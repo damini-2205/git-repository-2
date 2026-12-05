@@ -1,0 +1,9 @@
+Aws provide following services.
+
+EC2 -> is computing service
+
+S3 -> is storage service
+
+VPC -> provide virtual network
+
+
